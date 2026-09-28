@@ -1,4 +1,4 @@
-# The Personality Illusion Website
+# The Psychology of AI Website
 
 Website @ https://psychology-of-ai.github.io/.
 
